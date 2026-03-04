@@ -1,0 +1,151 @@
+/* PromptTester.css */
+.pt-wrapper {
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.pt-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+@media (max-width: 900px) {
+    .pt-body {
+        grid-template-columns: 1fr;
+    }
+}
+
+.pt-input-col {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.pt-textarea {
+    min-height: 160px !important;
+    resize: vertical;
+}
+
+.pt-result-col {
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+.pt-empty {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+    font-size: 14px;
+    text-align: center;
+    gap: 12px;
+    padding: 40px 0;
+}
+
+.pt-empty-icon {
+    font-size: 36px;
+    opacity: 0.5;
+}
+
+.pt-result {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.pt-result-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+}
+
+.pt-error-box {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    padding: 14px 16px;
+    border-radius: var(--radius-sm);
+    background: var(--danger-glow);
+    border: 1px solid rgba(248, 113, 113, 0.3);
+    color: var(--danger);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.pt-tokens {
+    margin-top: 4px;
+}
+
+.pt-token-box {
+    padding: 14px;
+    text-align: center;
+}
+
+.pt-score-mini {
+    margin-top: 8px;
+}
+
+.pt-model-select {
+    position: relative;
+}
+
+.pt-model-trigger {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    text-align: left;
+    cursor: pointer;
+}
+
+.pt-model-trigger-text {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: calc(100% - 24px);
+}
+
+.pt-model-caret {
+    color: var(--text-muted);
+    margin-left: 8px;
+}
+
+.pt-model-menu {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    right: 0;
+    z-index: 30;
+    max-height: 280px;
+    overflow-y: auto;
+    border: 1px solid var(--border-glow);
+    border-radius: var(--radius-sm);
+    background: var(--bg-surface);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    padding: 6px;
+}
+
+.pt-model-option {
+    width: 100%;
+    border: none;
+    background: transparent;
+    color: var(--text-primary);
+    text-align: left;
+    padding: 8px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.pt-model-option:hover,
+.pt-model-option.active {
+    background: color-mix(in srgb, var(--accent) 20%, transparent);
+}

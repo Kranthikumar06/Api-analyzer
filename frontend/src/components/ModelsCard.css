@@ -1,0 +1,50 @@
+/* ModelsCard.css */
+.models-card {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.models-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.models-search {
+    width: 220px !important;
+    padding: 8px 12px !important;
+    font-size: 13px !important;
+}
+
+.models-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-height: 420px;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+.model-item {
+    cursor: pointer;
+    user-select: none;
+}
+
+.model-item-selected {
+    border-color: var(--success) !important;
+    background: var(--success-glow) !important;
+}
+
+.model-item-info {
+    flex: 1;
+}
+
+.models-empty {
+    color: var(--text-muted);
+    font-size: 14px;
+    padding: 16px 0;
+}

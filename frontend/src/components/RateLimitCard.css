@@ -1,0 +1,49 @@
+/* RateLimitCard.css */
+.rl-card {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.rl-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.rl-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 12px;
+}
+
+.rl-metric {
+    padding: 16px;
+}
+
+.rl-unit {
+    font-size: 14px;
+    color: var(--text-muted);
+    font-weight: 400;
+}
+
+.rl-quota-bar {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.rl-quota-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.rl-quota-pct {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text-primary);
+    font-family: 'JetBrains Mono', monospace;
+}

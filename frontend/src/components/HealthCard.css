@@ -1,0 +1,71 @@
+/* HealthCard.css */
+.health-card {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.health-provider {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px 20px;
+    border-radius: var(--radius-md);
+    background: color-mix(in srgb, var(--pc, #4f9cf9) 8%, transparent);
+    border: 1px solid color-mix(in srgb, var(--pc, #4f9cf9) 25%, transparent);
+}
+
+.health-provider-icon {
+    font-size: 32px;
+    line-height: 1;
+}
+
+.health-provider-icon-img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+.health-provider-name {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.health-provider-slug {
+    font-size: 12px;
+    color: var(--text-muted);
+    font-family: 'JetBrains Mono', monospace;
+}
+
+.health-provider-status {
+    margin-left: auto;
+}
+
+.health-metrics {
+    margin-top: 4px;
+}
+
+.health-message {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 14px 18px;
+    border-radius: var(--radius-sm);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.health-message-ok {
+    background: var(--success-glow);
+    border: 1px solid rgba(52, 211, 153, 0.25);
+    color: var(--success);
+}
+
+.health-message-err {
+    background: var(--danger-glow);
+    border: 1px solid rgba(248, 113, 113, 0.25);
+    color: var(--danger);
+}

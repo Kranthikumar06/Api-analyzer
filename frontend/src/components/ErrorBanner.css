@@ -1,0 +1,50 @@
+/* ErrorBanner.css */
+.error-banner {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    padding: 16px 20px;
+    border-radius: var(--radius-md);
+    background: rgba(30, 8, 8, 0.9);
+    border: 1px solid rgba(248, 113, 113, 0.4);
+    color: var(--danger);
+    margin-bottom: 20px;
+}
+
+.error-banner-icon {
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.error-banner-body {
+    flex: 1;
+}
+
+.error-banner-body strong {
+    font-size: 14px;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 2px;
+}
+
+.error-banner-body p {
+    font-size: 13px;
+    color: rgba(248, 113, 113, 0.8);
+    line-height: 1.5;
+}
+
+.error-banner-close {
+    background: transparent;
+    border: none;
+    color: var(--danger);
+    cursor: pointer;
+    font-size: 16px;
+    opacity: 0.6;
+    flex-shrink: 0;
+    padding: 2px;
+    transition: opacity 200ms;
+}
+
+.error-banner-close:hover {
+    opacity: 1;
+}

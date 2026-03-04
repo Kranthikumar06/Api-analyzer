@@ -1,0 +1,101 @@
+/* ApiKeyInput.css */
+.akey-wrapper {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.akey-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.akey-provider-hint {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--pc, #4f9cf9) 15%, transparent);
+    border: 1px solid color-mix(in srgb, var(--pc, #4f9cf9) 35%, transparent);
+    color: var(--pc, #4f9cf9);
+    font-size: 12px;
+    font-weight: 600;
+    animation: fade-in-up 0.3s ease;
+}
+
+.akey-provider-hint-icon {
+    width: 16px;
+    height: 16px;
+    object-fit: contain;
+}
+
+.akey-input-row {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.akey-input-wrap {
+    position: relative;
+    flex: 1;
+}
+
+.akey-input {
+    padding-right: 44px !important;
+    width: 100%;
+}
+
+.akey-eye-btn {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    opacity: 0.9;
+    transition: opacity 200ms ease;
+    z-index: 2;
+}
+
+.akey-eye-btn:hover {
+    opacity: 1;
+}
+
+.akey-eye-icon {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    display: block;
+}
+
+.akey-eye-fallback {
+    font-size: 14px;
+    line-height: 1;
+    display: block;
+}
+
+.akey-hint-text {
+    font-size: 12px;
+    color: var(--danger);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.akey-hint-text::before {
+    content: '🔒';
+}
+
+@media (max-width: 600px) {
+    .akey-input-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}

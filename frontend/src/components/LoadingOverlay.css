@@ -1,0 +1,37 @@
+/* LoadingOverlay.css */
+.loverlay {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.loverlay-banner {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px 24px;
+    border-color: var(--border-glow);
+    animation: glow-pulse 2s ease-in-out infinite;
+}
+
+.loverlay-text strong {
+    font-size: 15px;
+    color: var(--text-primary);
+    display: block;
+    margin-bottom: 4px;
+}
+
+.loverlay-text p {
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.loverlay-skeletons {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+}
+
+.loverlay-skeleton-card {
+    padding: 24px;
+}
