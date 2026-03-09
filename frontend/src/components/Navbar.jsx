@@ -35,7 +35,7 @@ export default function Navbar() {
                         <span className="status-label">API Live</span>
                     </div>
                     <a
-                        href="https://github.com"
+                        href="https://github.com/Kranthikumar06"
                         target="_blank"
                         rel="noreferrer"
                         className="navbar-social-link"
